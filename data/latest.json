@@ -1,36 +1,36 @@
 {
-  "fetched_date": "2026-12-02",
-  "iso_week": "2026-W49",
+  "fetched_date": "2026-12-08",
+  "iso_week": "2026-W50",
   "publications": {
     "wanneer-praktijkexamen": {
       "slug": "wanneer-praktijkexamen",
       "parse_status": "ok",
-      "source_url": "https://view.publitas.com/37763/1301962/pdfs/b2ac3ce7-f059-4fee-b836-3fa3f4ad61da.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Praktijkexamens%2520auto%2520gemiddelde%2520wachttijd.pdf",
+      "source_url": "https://view.publitas.com/37763/1301962/pdfs/fd00c48f-64e4-4d8a-8356-680c1253e24d.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Praktijkexamens%2520auto%2520gemiddelde%2520wachttijd.pdf",
       "cover": {
-        "week": 48,
-        "period": "23 november - 29 november",
+        "week": 49,
+        "period": "30 november - 6 december",
         "exam": "Eerste examen"
       }
     },
     "wanneer-herexamen": {
       "slug": "wanneer-herexamen",
       "parse_status": "ok",
-      "source_url": "https://view.publitas.com/37763/2216496/pdfs/8efc5ec9-d854-4029-812b-7cdb1bcbfc52.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27CBR%2520-%2520wanneer-herexamen.pdf",
+      "source_url": "https://view.publitas.com/37763/2216496/pdfs/a6e25432-693c-4651-97b8-b76dd090de04.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27CBR%2520-%2520wanneer-herexamen.pdf",
       "cover": {
-        "week": 48,
-        "period": "23 november - 29 november",
+        "week": 49,
+        "period": "30 november - 6 december",
         "exam": "Herexamen"
       }
     },
     "wanneer-theorie-examen": {
       "slug": "wanneer-theorie-examen",
       "parse_status": "ok",
-      "source_url": "https://view.publitas.com/37763/1325958/pdfs/564fcfa5-1554-42d0-9835-5c467d33c2e5.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Wanneer%2520theorie-examen.pdf",
+      "source_url": "https://view.publitas.com/37763/1325958/pdfs/12f9ab4d-3487-441a-aa3f-330bac131eb4.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Wanneer%2520theorie-examen.pdf",
       "cover": {
-        "week": 48,
-        "period": "23 november - 29 november",
+        "week": 49,
+        "period": "30 november - 6 december",
         "exam": "Theorie-examen",
-        "national_avg_weeks": 1.8
+        "national_avg_weeks": 1.6
       }
     }
   }
