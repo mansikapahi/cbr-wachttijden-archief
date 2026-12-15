@@ -1,0 +1,387 @@
+{
+  "slug": "wanneer-praktijkexamen",
+  "parse_status": "ok",
+  "source_url": "https://view.publitas.com/37763/1301962/pdfs/d019c5f8-e8d9-4f3d-8eec-2ee6138a042a.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Praktijkexamens%2520auto%2520gemiddelde%2520wachttijd.pdf",
+  "source_file": "wanneer-praktijkexamen.pdf",
+  "cover": {
+    "week": 50,
+    "exam": "Eerste examen"
+  },
+  "provinces": {
+    "Zuid-Holland": {
+      "Sassenheim": "1-4",
+      "Zoetermeer": "1-4",
+      "Rijswijk": 5,
+      "Gouda": "1-4",
+      "Schelluinen": "1-4",
+      "Dordrecht": 5,
+      "Rotterdam": 5,
+      "Spijkenisse": 5,
+      "Barendrecht": "1-4"
+    },
+    "Zeeland": {
+      "Goes": "1-4",
+      "Vlissingen": "1-4",
+      "Terneuzen": "1-4"
+    },
+    "Flevoland": {
+      "Emmeloord": 6
+    },
+    "Friesland": {
+      "Leeuwarden": "1-4",
+      "Sneek": "1-4",
+      "Heerenveen": "1-4"
+    },
+    "Gelderland": {
+      "Harderwijk": "1-4",
+      "Arnhem": 5,
+      "Doetinchem": "1-4",
+      "Tiel": "1-4",
+      "Apeldoorn": "1-4",
+      "Nijmegen": "1-4"
+    },
+    "Groningen": {
+      "Groningen": 5,
+      "Winschoten": "1-4"
+    },
+    "Limburg": {
+      "Kerkrade": "1-4",
+      "Maastricht": "1-4",
+      "Urmond": "1-4",
+      "Venlo": "1-4",
+      "Weert": "1-4",
+      "Roermond": "1-4"
+    },
+    "Noord-Brabant": {
+      "Breda": "1-4",
+      "Berkel-Enschot": "1-4",
+      "Bergen op Zoom": "1-4",
+      "Den Bosch": "1-4",
+      "Eindhoven": "1-4",
+      "Mierlo": 5
+    },
+    "Noord-Holland": {
+      "-": 6,
+      "Den Helder": "1-4",
+      "Alkmaar": "1-4",
+      "Hoorn": 4,
+      "Zaandam": "1-4",
+      "Haarlem": "1-4",
+      "Amsterdam": "1-4"
+    },
+    "Overijssel": {
+      "Zwolle": 5,
+      "Almelo": 5,
+      "Deventer": 5,
+      "Hengelo": 5
+    },
+    "Utrecht": {
+      "Utrecht": 5,
+      "Eemnes": "1-4",
+      "Leusden": "1-4"
+    },
+    "Drenthe": {
+      "Assen": "1-4",
+      "Emmen": "1-4",
+      "Hoogeveen": "1-4",
+      "Meppel": 7
+    }
+  },
+  "locations": {
+    "Sassenheim": {
+      "province": "Zuid-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Zoetermeer": {
+      "province": "Zuid-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Rijswijk": {
+      "province": "Zuid-Holland",
+      "weeks": 5
+    },
+    "Gouda": {
+      "province": "Zuid-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Schelluinen": {
+      "province": "Zuid-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Dordrecht": {
+      "province": "Zuid-Holland",
+      "weeks": 5
+    },
+    "Rotterdam": {
+      "province": "Zuid-Holland",
+      "weeks": 5
+    },
+    "Spijkenisse": {
+      "province": "Zuid-Holland",
+      "weeks": 5
+    },
+    "Barendrecht": {
+      "province": "Zuid-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Goes": {
+      "province": "Zeeland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Vlissingen": {
+      "province": "Zeeland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Terneuzen": {
+      "province": "Zeeland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Emmeloord": {
+      "province": "Flevoland",
+      "weeks": 6
+    },
+    "Leeuwarden": {
+      "province": "Friesland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Sneek": {
+      "province": "Friesland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Heerenveen": {
+      "province": "Friesland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Harderwijk": {
+      "province": "Gelderland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Arnhem": {
+      "province": "Gelderland",
+      "weeks": 5
+    },
+    "Doetinchem": {
+      "province": "Gelderland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Tiel": {
+      "province": "Gelderland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Apeldoorn": {
+      "province": "Gelderland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Nijmegen": {
+      "province": "Gelderland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Groningen": {
+      "province": "Groningen",
+      "weeks": 5
+    },
+    "Winschoten": {
+      "province": "Groningen",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Kerkrade": {
+      "province": "Limburg",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Maastricht": {
+      "province": "Limburg",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Urmond": {
+      "province": "Limburg",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Venlo": {
+      "province": "Limburg",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Weert": {
+      "province": "Limburg",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Roermond": {
+      "province": "Limburg",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Breda": {
+      "province": "Noord-Brabant",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Berkel-Enschot": {
+      "province": "Noord-Brabant",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Bergen op Zoom": {
+      "province": "Noord-Brabant",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Den Bosch": {
+      "province": "Noord-Brabant",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Eindhoven": {
+      "province": "Noord-Brabant",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Mierlo": {
+      "province": "Noord-Brabant",
+      "weeks": 5
+    },
+    "-": {
+      "province": "Noord-Holland",
+      "weeks": 6
+    },
+    "Den Helder": {
+      "province": "Noord-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Alkmaar": {
+      "province": "Noord-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Hoorn": {
+      "province": "Noord-Holland",
+      "weeks": 4
+    },
+    "Zaandam": {
+      "province": "Noord-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Haarlem": {
+      "province": "Noord-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Amsterdam": {
+      "province": "Noord-Holland",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Zwolle": {
+      "province": "Overijssel",
+      "weeks": 5
+    },
+    "Almelo": {
+      "province": "Overijssel",
+      "weeks": 5
+    },
+    "Deventer": {
+      "province": "Overijssel",
+      "weeks": 5
+    },
+    "Hengelo": {
+      "province": "Overijssel",
+      "weeks": 5
+    },
+    "Utrecht": {
+      "province": "Utrecht",
+      "weeks": 5
+    },
+    "Eemnes": {
+      "province": "Utrecht",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Leusden": {
+      "province": "Utrecht",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Assen": {
+      "province": "Drenthe",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Emmen": {
+      "province": "Drenthe",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Hoogeveen": {
+      "province": "Drenthe",
+      "weeks": "1-4",
+      "weeks_min": 1,
+      "weeks_max": 4
+    },
+    "Meppel": {
+      "province": "Drenthe",
+      "weeks": 7
+    }
+  },
+  "parse_warnings": [
+    "Noord-Holland/Hoorn: extra badge '1' ignored (kept closer one)"
+  ]
+}
