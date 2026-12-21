@@ -1,35 +1,36 @@
 {
-  "fetched_date": "2026-12-16",
-  "iso_week": "2026-W51",
+  "fetched_date": "2026-12-21",
+  "iso_week": "2026-W52",
   "publications": {
     "wanneer-praktijkexamen": {
       "slug": "wanneer-praktijkexamen",
       "parse_status": "ok",
-      "source_url": "https://view.publitas.com/37763/1301962/pdfs/d019c5f8-e8d9-4f3d-8eec-2ee6138a042a.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Praktijkexamens%2520auto%2520gemiddelde%2520wachttijd.pdf",
+      "source_url": "https://view.publitas.com/37763/1301962/pdfs/e3e2aabc-ddc7-4606-8ac5-ec662dde01e8.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Praktijkexamens%2520auto%2520gemiddelde%2520wachttijd.pdf",
       "cover": {
-        "week": 50,
+        "week": 51,
+        "period": "14 december - 20 december",
         "exam": "Eerste examen"
       }
     },
     "wanneer-herexamen": {
       "slug": "wanneer-herexamen",
       "parse_status": "ok",
-      "source_url": "https://view.publitas.com/37763/2216496/pdfs/05f9c6ae-c478-4538-9c63-ebd3acc6051a.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27CBR%2520-%2520wanneer-herexamen.pdf",
+      "source_url": "https://view.publitas.com/37763/2216496/pdfs/16af1085-3a2e-4514-a87a-bb8ec6b2c604.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27CBR%2520-%2520wanneer-herexamen.pdf",
       "cover": {
-        "week": 50,
-        "period": "7 december - 13 december",
+        "week": 51,
+        "period": "14 december - 20 december",
         "exam": "Herexamen"
       }
     },
     "wanneer-theorie-examen": {
       "slug": "wanneer-theorie-examen",
       "parse_status": "ok",
-      "source_url": "https://view.publitas.com/37763/1325958/pdfs/725c118c-2e96-4619-8dd0-bf5b40d32a6d.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Wanneer%2520theorie-examen.pdf",
+      "source_url": "https://view.publitas.com/37763/1325958/pdfs/33a284a4-a089-449b-96f9-0f7494aa3bd8.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Wanneer%2520theorie-examen.pdf",
       "cover": {
-        "week": 50,
-        "period": "7 december - 13 december",
+        "week": 51,
+        "period": "14 december - 20 december",
         "exam": "Theorie-examen",
-        "national_avg_weeks": 1.5
+        "national_avg_weeks": 1.8
       }
     }
   }
